@@ -1,0 +1,418 @@
+:root {
+  --cu-ink: #142638;
+  --cu-muted: #465a6c;
+  --cu-blue: #173a60;
+  --cu-action: #1e517d;
+  --cu-line: #dce5eb;
+  --cu-paper: #f3f6f8;
+}
+
+body[data-coachunion-design],
+.cu-schedule,
+.cu-schedule-header {
+  color: var(--cu-ink);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body[data-coachunion-design] { background: #fff; }
+body[data-coachunion-design]::before,
+body[data-coachunion-design]::after { display: none; }
+body[data-coachunion-design] .icu-progress { background: #4f8bab; }
+
+body[data-coachunion-design] header.site-header {
+  background: #fff !important;
+  backdrop-filter: none !important;
+  box-shadow: 0 1px 8px #14263812 !important;
+}
+
+.cu-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  color: var(--cu-ink);
+  font-weight: 750;
+  letter-spacing: -.035em;
+  white-space: nowrap;
+}
+
+.cu-brand span {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: .55rem;
+  background: var(--cu-blue);
+  color: #fff;
+  font-size: .72rem;
+  letter-spacing: .045em;
+}
+
+body[data-coachunion-design] .site-header > .container > a[href*="wa.me"] {
+  background: var(--cu-action) !important;
+  border-radius: .6rem !important;
+  box-shadow: none !important;
+}
+
+.cu-course-name {
+  color: #395c78;
+  font-size: .84rem;
+  font-weight: 750;
+  letter-spacing: .085em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+.cu-schedule-intro h1 {
+  font-weight: 760;
+  letter-spacing: -.052em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.cu-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: .67rem 1.05rem;
+  border: 1px solid transparent;
+  border-radius: .6rem;
+  font-size: .94rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+}
+.cu-button-primary { background: var(--cu-action); color: #fff; }
+.cu-button-primary:hover { background: #173b5c; }
+.cu-button-outline { border-color: #bfced9; }
+.cu-button-outline:hover { background: #647f9614; }
+.cu-button-on-dark { background: #fff; color: var(--cu-blue); }
+.cu-button-on-dark:hover { background: #e4f0f8; }
+
+.cu-inline-link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+}
+
+.cu-price-card {
+  padding: clamp(1.1rem, 3vw, 2rem);
+  border: 1px solid var(--cu-line);
+  border-radius: 1rem;
+  background: #fff;
+  color: var(--cu-ink);
+}
+.cu-inline-link { color: var(--cu-action); font-weight: 650; }
+#countdown-timer[hidden] { display: none; }
+
+.cu-price-card h3 { font-size: 1.45rem; font-weight: 750; }
+.cu-price-card ol {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0 1.6rem;
+  padding-inline-start: 1.35rem;
+  list-style: decimal;
+  color: var(--cu-muted);
+}
+.cu-price-card li::marker { color: var(--cu-action); font-weight: 750; }
+
+[data-coachunion-design] main section > .container > h2,
+[data-coachunion-design] .icu-program-section h2 { letter-spacing: -.035em; }
+
+[data-coachunion-design] .icu-program-card { box-shadow: none; border-color: var(--cu-line); border-radius: 1rem; }
+[data-coachunion-design] .icu-program-card-head { min-height: 0; }
+[data-coachunion-design] .icu-program-card-head::before { display: none; }
+[data-coachunion-design] .icu-program-card--one { --pc-from: #193d5e; --pc-to: #305e80; }
+[data-coachunion-design] .icu-program-card--two { --pc-from: #195050; --pc-to: #286967; }
+[data-coachunion-design] .icu-program-card--three { --pc-from: #43375d; --pc-to: #5d4d79; }
+[data-coachunion-design] .icu-program-card--four { --pc-from: #68452e; --pc-to: #805b40; }
+[data-coachunion-design] .icu-program-modules { margin-top: .6rem; }
+[data-coachunion-design] .teacher-card { border: 1px solid var(--cu-line); border-radius: 1rem; }
+
+[data-coachunion-design] #consultation,
+[data-coachunion-design] #consultation .bg-gradient-to-br { background: var(--cu-blue); }
+#consultation .cu-button-on-dark { margin-top: 1.2rem; }
+[data-coachunion-design] #pricing .icu-total-price { background: #fff; border-color: var(--cu-line); }
+
+.cu-schedule-header { background: #fff; border-bottom: 1px solid var(--cu-line); }
+.cu-schedule-header > .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-height: 4.1rem;
+}
+.cu-schedule { background: var(--cu-paper); }
+.cu-schedule-intro { max-width: 53rem; margin: 0 auto 1.75rem; text-align: center; }
+.cu-schedule-intro h1 { margin: .6rem 0 .85rem; font-size: clamp(2.1rem, 5vw, 3.75rem); }
+.cu-schedule-intro > p:last-child { color: var(--cu-muted); text-wrap: pretty; }
+.cu-schedule #schedule-modules > div { background: #fff; border: 1px solid var(--cu-line); box-shadow: none; }
+
+.cu-button:focus-visible,
+.cu-brand:focus-visible,
+.cu-intro a:focus-visible,
+.cu-schedule a:focus-visible { outline: 3px solid #c4833b; outline-offset: 3px; }
+
+@media (max-width: 390px) {
+  .cu-schedule-header .cu-button { font-size: .82rem; padding-inline: .6rem; }
+  body[data-coachunion-design] header.site-header > .container { gap: .45rem; }
+  body[data-coachunion-design] .site-header > .container > a[href*="wa.me"] {
+    font-size: .83rem;
+    padding-inline: .7rem !important;
+  }
+}
+
+@media (max-width: 767px) {
+  body[data-coachunion-design] { padding-bottom: 0; }
+  body[data-coachunion-design] .site-header > .container > a[href*="wa.me"] { display: inline-flex; }
+  body[data-coachunion-design] #mobile-menu-button { min-width: 40px; min-height: 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has([data-coachunion-design]) { scroll-behavior: auto; }
+}
+
+.cu-skip-link {
+  position: fixed;
+  z-index: 10;
+  top: .5rem;
+  left: .5rem;
+  transform: translateY(-200%);
+  padding: .65rem 1rem;
+  border-radius: .4rem;
+  background: #fff;
+  color: var(--cu-blue);
+}
+.cu-skip-link:focus { transform: none; }
+
+[data-coachunion-design] #coach-competencies .competency-header > .flex-1 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+[data-coachunion-design] .accordion-btn:focus-visible {
+  outline: 3px solid var(--cu-action);
+  outline-offset: -4px;
+}
+[data-coachunion-design] footer { overflow-wrap: anywhere; }
+
+.cu-intro {
+  background: linear-gradient(105deg, #081c32e8, #123653c9),
+    url("https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=1350&q=80") center / cover;
+  color: #fff;
+}
+
+.cu-intro .cu-intro-layout,
+.cu-prepayment .cu-prepayment-content {
+  width: min(100% - 3rem, 1120px);
+}
+
+.cu-intro-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(16.5rem, 1fr);
+  align-items: center;
+  gap: clamp(1.75rem, 5vw, 4.25rem);
+  padding-block: clamp(3rem, 5vw, 4.25rem);
+}
+
+.cu-intro-program {
+  color: #f8c866;
+  font-size: .9rem;
+  font-weight: 750;
+}
+
+.cu-intro h1 {
+  margin: .85rem 0 .9rem;
+  font-size: clamp(2.1rem, 3.45vw, 3rem);
+  font-weight: 760;
+  letter-spacing: -.045em;
+  line-height: 1.07;
+}
+
+.cu-intro-description {
+  max-width: 52ch;
+  color: #e2edf7;
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  line-height: 1.55;
+}
+
+.cu-intro-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem clamp(1.2rem, 2.6vw, 2.3rem);
+  margin-top: 1.6rem;
+}
+
+.cu-intro-facts dt {
+  color: #d4e0eb;
+  font-size: .73rem;
+  font-weight: 700;
+  letter-spacing: .045em;
+  text-transform: uppercase;
+}
+.cu-intro-facts dd { margin-top: .28rem; font-size: 1.05rem; font-weight: 750; }
+.cu-intro-duration { margin-top: .55rem; color: #d4e0eb; font-size: .84rem; }
+
+.cu-intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin-top: .85rem;
+  padding-top: 1rem;
+  border-top: 1px solid #b5c8db55;
+}
+
+.cu-intro .cu-intro-consultation { background: #f8c866; color: #13283e; }
+.cu-intro .cu-intro-consultation:hover { background: #ffda8d; }
+.cu-intro .cu-intro-schedule { border-color: #899eb1; background: #163650; color: #fff; }
+.cu-intro .cu-intro-schedule:hover { background: #244966; }
+
+.cu-intro-visual { display: grid; justify-items: center; gap: .75rem; }
+.cu-intro-emblem {
+  width: min(90%, 320px);
+  height: auto;
+  filter: drop-shadow(0 10px 22px #07142155);
+}
+
+.cu-intro-countdown { width: min(100%, 340px); text-align: center; }
+.cu-intro-countdown > p { margin-bottom: .48rem; color: #d4e0eb; font-size: .78rem; font-weight: 650; }
+.cu-countdown-units { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .45rem; }
+.cu-countdown-units > div {
+  display: grid;
+  gap: .12rem;
+  padding: .46rem .12rem;
+  border: 1px solid #7893ad;
+  border-radius: .55rem;
+  background: #14365a;
+}
+.cu-countdown-units > div:nth-child(2) { background: #174767; }
+.cu-countdown-units > div:nth-child(3) { background: #604b2e; }
+.cu-countdown-units > div:nth-child(4) { background: #1e3751; }
+.cu-countdown-units strong { font-size: 1.45rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.cu-countdown-units span { color: #e4edf6; font-size: .7rem; }
+
+.cu-prepayment { color: var(--cu-ink); border-bottom: 1px solid var(--cu-line); }
+.cu-prepayment-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .6rem 1.25rem;
+  padding-block: 1.2rem;
+}
+.cu-prepayment p { color: var(--cu-muted); font-size: .84rem; font-weight: 650; }
+.cu-prepayment strong { font-size: 1.1rem; }
+.cu-prepayment span { margin-inline-start: .4rem; color: var(--cu-muted); font-size: .84rem; }
+
+@media (max-width: 767px) {
+  .cu-intro {
+    background-image: linear-gradient(105deg, #081c32eb, #123653d9),
+      url("https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=720&q=58");
+  }
+  .cu-intro .cu-intro-layout,
+  .cu-prepayment .cu-prepayment-content { width: min(100% - 2.5rem, 540px); }
+  .cu-intro-layout { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; padding-block: 1.65rem 1.15rem; }
+  .cu-intro h1 { font-size: clamp(1.75rem, 7.6vw, 2.15rem); overflow-wrap: anywhere; }
+  .cu-intro-program { font-size: .78rem; }
+  .cu-intro-facts { column-gap: 1rem; margin-top: 1rem; }
+  .cu-intro-facts dd { font-size: .94rem; }
+  .cu-intro-facts dt { font-size: .67rem; }
+  .cu-intro-format { flex-basis: 100%; }
+  .cu-intro-format dt { display: none; }
+  .cu-intro-format dd { margin: 0; color: #d4e0eb; font-size: .84rem; font-weight: 500; }
+  .cu-intro-actions { display: grid; }
+  .cu-intro-emblem { width: 116px; }
+  .cu-intro-countdown { width: 100%; }
+  .cu-countdown-units strong { font-size: 1.28rem; }
+}
+
+.cu-award-section {
+  padding-block: clamp(2.75rem, 6vw, 4.75rem);
+  background: #fff;
+}
+
+.cu-award-card {
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+  padding: clamp(1rem, 3.6vw, 2.75rem);
+  border: 1px solid var(--cu-line);
+  border-radius: 1rem;
+  background: var(--cu-paper);
+}
+
+.cu-award-heading {
+  display: flex;
+  align-items: center;
+  gap: clamp(.6rem, 2vw, 1.35rem);
+}
+
+.cu-award-heading img {
+  width: clamp(4.5rem, 10vw, 8rem);
+  height: auto;
+  flex: none;
+}
+
+.cu-award-heading h2 {
+  color: var(--cu-ink);
+  font-size: clamp(1.65rem, 4vw, 2.5rem);
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: -.035em;
+}
+
+.cu-award-heading h2::after { display: none; }
+
+.cu-award-lead {
+  margin-top: .8rem;
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.55;
+}
+
+.cu-award-points {
+  display: grid;
+  gap: .7rem 1rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--cu-line);
+  color: var(--cu-muted);
+  font-size: .94rem;
+  line-height: 1.45;
+}
+
+.cu-award-points li {
+  display: flex;
+  gap: .55rem;
+  align-items: baseline;
+}
+
+.cu-award-points i { color: var(--cu-action); }
+
+.cu-award-video {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--cu-line);
+  border-radius: .8rem;
+  background: #fff;
+}
+
+.cu-award-video-player {
+  position: relative;
+  aspect-ratio: 16 / 9;
+}
+
+.cu-award-video .icu-video-play { background: var(--cu-action); }
+.cu-award-video .icu-video-preview:hover .icu-video-play { background: var(--cu-blue); }
+
+.cu-award-video figcaption {
+  padding: .65rem .9rem;
+  color: var(--cu-muted);
+  font-size: .88rem;
+  line-height: 1.4;
+}
+
+@media (min-width: 640px) {
+  .cu-award-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 900px) {
+  .cu-award-card { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); }
+}
