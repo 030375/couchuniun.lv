@@ -163,6 +163,32 @@
     <!-- Custom Styles -->
 
 
+<style id="cu-credentials-competencies">
+#course-credentials{scroll-margin-top:100px}
+.cu-credential-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1.55rem;align-items:start}
+.cu-credential-card{border:1px solid var(--cu-line,#dce5eb);border-radius:1rem;background:#fff;padding:1.5rem;box-shadow:0 10px 24px #1426380a;min-width:0}
+.cu-credential-primary{border-top:4px solid var(--cu-action,#1e517d)}
+.cu-credential-image-button{display:block;width:100%;border:1px solid #dce5eb;border-radius:.65rem;overflow:hidden;background:#fff;color:var(--cu-blue,#173a60);cursor:zoom-in;text-align:center;padding:0;transition:border-color .15s,box-shadow .15s}
+.cu-credential-image-button:hover,.cu-credential-image-button:focus-visible{border-color:var(--cu-action,#1e517d);box-shadow:0 0 0 3px #1e517d22;outline:none}
+.cu-credential-image-button img{display:block;width:100%;height:auto;object-fit:contain}
+.cu-document-zoom{display:flex;align-items:center;justify-content:center;gap:.45rem;background:#edf3f7;padding:.7rem .35rem;font-size:.86rem;font-weight:700;line-height:1.2}
+.cu-credential-diplomas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.65rem}
+.cu-competency-groups{display:grid;gap:1rem;max-width:64rem;margin:auto}
+.cu-competency-group{background:#fff;border:1px solid var(--cu-line,#dce5eb);border-radius:.85rem;overflow:hidden;box-shadow:0 6px 20px #14263809}
+.cu-competency-summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.15rem 1.4rem;list-style:none;cursor:pointer;color:var(--cu-ink,#142638);line-height:1.4}
+.cu-competency-summary::-webkit-details-marker{display:none}
+.cu-competency-summary:hover{background:#f4f8fa}
+.cu-competency-summary:focus-visible{outline:2px solid var(--cu-action,#1e517d);outline-offset:-3px}
+.cu-competency-summary strong{display:block;font-size:1.16rem;font-weight:750}
+.cu-competency-summary small{display:block;margin-top:.35rem;color:var(--cu-muted,#465a6c);font-size:.875rem}
+.cu-competency-action{display:flex;align-items:center;justify-content:center;gap:.65rem;flex-shrink:0;border-radius:.55rem;background:var(--cu-action,#1e517d);color:white;padding:.7rem .85rem;font-weight:700;font-size:.875rem}
+.cu-hide-label,.cu-competency-group[open] .cu-show-label{display:none}
+.cu-competency-group[open] .cu-hide-label{display:inline}
+.cu-competency-group[open] .cu-competency-action i{transform:rotate(180deg)}
+.cu-competency-body{border-top:1px solid #dce5eb;padding:1.2rem}
+.cu-competency-inner{margin:0}
+@media(max-width:767px){.cu-credential-grid{grid-template-columns:minmax(0,1fr)}.cu-credential-card{padding:1rem}.cu-competency-summary{padding:1rem;gap:.7rem;align-items:flex-start;flex-direction:column}.cu-competency-action{width:100%}.cu-competency-body{padding:.75rem}.cu-competency-inner .competency-header{padding:.85rem}.cu-competency-inner .competency-header h3{font-size:1rem}}
+</style>
 </head>
 <body data-coachunion-design class="bg-gray-50">
     <a class="icu-skip-link" href="#main-content">Перейти к основному содержимому</a>
@@ -415,6 +441,118 @@
     </div>
     
   </div>
+</section>
+
+<section id="course-credentials" class="py-12 sm:py-16 bg-light" aria-labelledby="course-credentials-title">
+  <div class="container mx-auto px-4 max-w-6xl">
+    <p class="icu-section-kicker">Документы после обучения</p>
+    <h2 id="course-credentials-title" class="text-3xl md:text-4xl font-bold text-center mb-8">Как выглядит ваш сертификат?</h2>
+    <div class="cu-credential-grid">
+      <article class="cu-credential-card cu-credential-primary">
+        <h3 class="text-2xl font-bold mb-4">Professional Coach ICU</h3>
+        <button type="button" class="cu-credential-image-button" data-full="https://i.imgur.com/BZ0tEg8.jpeg" aria-label="Увеличить образец сертификата Professional Coach ICU">
+          <img src="https://i.imgur.com/BZ0tEg8.jpeg" width="2200" height="1507" alt="Пример сертификата Professional Coach ICU" loading="lazy" decoding="async">
+          <span class="cu-document-zoom"><i class="fas fa-search-plus" aria-hidden="true"></i> Увеличить сертификат</span>
+        </button>
+        <p class="text-gray-600 mt-4">Сертификат Professional Coach ICU на английском языке выдаётся после выполнения требований программы, практики и супервизии.</p>
+      </article>
+      <article class="cu-credential-card">
+        <h3 class="text-xl font-bold mb-4">Образец приложения к диплому</h3>
+        <div class="cu-credential-diplomas">
+          <button type="button" class="cu-credential-image-button" data-full="https://i.imgur.com/sh8jjn5.jpeg" aria-label="Увеличить первую страницу приложения к диплому">
+            <img src="https://i.imgur.com/sh8jjn5.jpeg" width="216" height="300" alt="Первая сторона диплома" loading="lazy" decoding="async"><span class="cu-document-zoom">Страница 1 <i class="fas fa-search-plus" aria-hidden="true"></i></span>
+          </button>
+          <button type="button" class="cu-credential-image-button" data-full="https://i.imgur.com/Hd3pJh2.jpeg" aria-label="Увеличить вторую страницу приложения к диплому">
+            <img src="https://i.imgur.com/Hd3pJh2.jpeg" width="216" height="300" alt="Вторая сторона диплома" loading="lazy" decoding="async"><span class="cu-document-zoom">Страница 2 <i class="fas fa-search-plus" aria-hidden="true"></i></span>
+          </button>
+        </div>
+        <p class="text-gray-600 mt-4">Образец приложения к диплому. Условия получения дополнительного документа о переподготовке уточняйте у координатора.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="py-20 bg-gray-50">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-6">
+      Стоимость обучения
+    </h2>
+    <div class="icu-total-price" aria-label="Стоимость всей программы">
+      <div><span class="icu-price-label">Оплата по модулям</span><strong>180 € за модуль</strong><small>Можно платить за каждый модуль отдельно. Всего 1 440 € за 8 модулей.</small></div>
+      <div><span class="icu-price-label">При полной предоплате со скидкой 15%</span><strong>1 224 €</strong><small>Экономия 216 €</small></div>
+      <p class="icu-price-legal">Расчёт на основе опубликованных условий. Состав стоимости, порядок оплаты и условия выдачи документов уточняйте у координатора перед оформлением.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+      
+      <article class="cu-price-card">
+        <h3>Как записаться на курс</h3>
+        <ol>
+          <li>Напишите координатору в WhatsApp напрямую или через форму.</li>
+          <li>Обсудите программу, расписание и условия сертификации на бесплатной консультации.</li>
+          <li>Согласуйте участие и удобный способ оплаты.</li>
+        </ol>
+        <a class="cu-button cu-button-primary" href="#consultation">Связаться с координатором</a>
+      </article>
+
+      <!-- Accreditation -->
+      <div class="relative bg-white rounded-xl shadow-lg border border-gray-200 overflow-hidden group">
+        <div class="bg-secondary text-white p-6">
+          <h3 class="text-2xl font-bold mb-2">Сертификация и документы</h3>
+          <p class="text-lg">Professional Coach ICU</p>
+        </div>
+        <div class="p-6 space-y-6">
+          <!-- Logo + Info -->
+          <div class="flex items-center space-x-4">
+            <div class="relative">
+              <img
+                src="https://i.imgur.com/BZ0tEg8.jpeg" width="320" height="220"
+                alt="Professional Coach ICU"
+                class="w-16 h-16 rounded-lg shadow"
+               loading="lazy" decoding="async">
+              <!-- Лупа -->
+              <button type="button"
+                class="absolute inset-0 flex items-center justify-center bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity"
+                data-full="https://i.imgur.com/BZ0tEg8.jpeg"
+                aria-label="Просмотреть сертификат"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg"
+                     class="w-8 h-8 text-white"
+                     fill="none" viewBox="0 0 24 24"
+                     stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M21 21l-4.35-4.35M9.5 17a7.5 7.5 0 100-15 7.5 7.5 0 000 15z" />
+                </svg>
+              </button>
+            </div>
+            <div>
+              <h4 class="font-bold">Professional Coach ICU</h4>
+              <p class="text-sm text-gray-600">Международный сертификат</p>
+            </div>
+          </div>
+
+          <ul class="space-y-4">
+            <li class="flex items-start">
+              <i class="fas fa-university text-primary mt-1 mr-2"></i>
+              <span>Историческая оценка обучения ICU университетом Thomas Edison State University (2015–2025)</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-graduation-cap text-primary mt-1 mr-2"></i>
+              <span>До 6 кредитов TESU — только после индивидуального рассмотрения заявки, без гарантии</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-handshake text-primary mt-1 mr-2"></i>
+              <span><a class="cu-inline-link" href="#course-credentials">Образцы документов и условия получения</a></span>
+            </li>
+          <li class="flex items-start"><i class="fas fa-info-circle text-primary mt-1 mr-2" aria-hidden="true"></i><span>Период оценки TESU закончился 30 июня 2025 года. <a href="https://www2.tesu.edu/oplr/client.php?client=ICU" target="_blank" rel="noopener noreferrer" class="text-primary underline">Проверить актуальные условия в реестре университета</a>.</span></li>
+          </ul>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
 </section>
 
     <!-- Why Become a Coach -->
@@ -953,9 +1091,328 @@
   </div>
 </section>
 
+
+
+
+<!-- Optimized Learning Process Section -->
+<section id="learning" class="py-12 sm:py-16 bg-light">
+  <div class="container mx-auto px-4">
+    <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-8 sm:mb-12">
+      Как проходит обучение
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+      <!-- Теоретические и практические занятия -->
+      <div class="bg-white p-6 sm:p-8 rounded-xl shadow-md text-center">
+        <div class="w-12 h-12 sm:w-14 sm:h-14 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-video text-white text-xl sm:text-2xl"></i>
+        </div>
+        <h3 class="text-lg sm:text-xl font-semibold mb-2">
+          Теоретические и практические занятия
+        </h3>
+        <p class="text-gray-600 text-sm sm:text-base">
+          Занятия проходят онлайн в Zoom на русском языке, преимущественно по субботам и воскресеньям. Первый учебный день — 6 марта 2027 года. <a class="cu-inline-link" href="/raspisanie.html">Смотрите расписание модулей</a>.
+        </p>
+      </div>
+
+      <!-- Межмодульная практика -->
+      <div class="bg-white p-6 sm:p-8 rounded-xl shadow-md text-center">
+        <div class="w-12 h-12 sm:w-14 sm:h-14 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-users text-white text-xl sm:text-2xl"></i>
+        </div>
+        <h3 class="text-lg sm:text-xl font-semibold mb-2">
+          Межмодульная практика
+        </h3>
+        <p class="text-gray-600 text-sm sm:text-base">
+          Студенты проводят сессии в тройках и мини‑группах для закрепления навыков.
+        </p>
+      </div>
+
+      <!-- Групповые супервизии -->
+      <div class="bg-white p-6 sm:p-8 rounded-xl shadow-md text-center">
+        <div class="w-12 h-12 sm:w-14 sm:h-14 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-chalkboard-teacher text-white text-xl sm:text-2xl"></i>
+        </div>
+        <h3 class="text-lg sm:text-xl font-semibold mb-2">
+          Групповые супервизии
+        </h3>
+        <p class="text-gray-600 text-sm sm:text-base">
+          Практика коуч‑сессий под руководством супервизора ICU.
+        </p>
+      </div>
+
+      <!-- Сдача экзамена -->
+      <div class="bg-white p-6 sm:p-8 rounded-xl shadow-md text-center">
+        <div class="w-12 h-12 sm:w-14 sm:h-14 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-file-alt text-white text-xl sm:text-2xl"></i>
+        </div>
+        <h3 class="text-lg sm:text-xl font-semibold mb-2">
+          Сдача экзамена
+        </h3>
+        <p class="text-gray-600 text-sm sm:text-base">
+          Тесты и поведенческая сертификация для закрепления материала.
+        </p>
+      </div>
+
+      <!-- Получение документов -->
+      <div class="bg-white p-6 sm:p-8 rounded-xl shadow-md text-center">
+        <div class="w-12 h-12 sm:w-14 sm:h-14 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-certificate text-white text-xl sm:text-2xl"></i>
+        </div>
+        <h3 class="text-lg sm:text-xl font-semibold mb-2">
+          Получение документов
+        </h3>
+        <p class="text-gray-600 text-sm sm:text-base">
+          Сертификат Professional Coach ICU выдаётся при выполнении сертификационных требований.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Teachers -->
+    <section id="teachers" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">
+                Ведущие преподаватели
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
+                <div class="teacher-card bg-light rounded-xl overflow-hidden shadow-lg">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-16 h-16 bg-gray-300 rounded-full mr-4 overflow-hidden">
+                                <img src="/img/web_img/742-mixail.webp" width="395" height="400" alt="Дернаковский Михаил" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold">Дернаковский Михаил Викторович</h3>
+                                <p class="text-accent">Мастер Тренер ICU</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Бизнес-тренер, аккредитованный Мастер Тренер ICU. Член консультативного Совета в сфере HR-менеджмента Университета Франклина (США). Преподаватель программы МВА. Учредитель группы компаний «Коучинг Центр ICU» и 5 юридических лиц. Реализовал более тысячи тренинговых и коучинговых проектов в Литве, Латвии, Эстонии, Польше, Грузии, Беларуси, Украине, России.
+                        </p>
+                        <p class="text-gray-600 mb-4">
+                            Образование: врач психиатр, психотерапевт; психолог со специализацией предпринимательская деятельность и менеджмент. Дополнительное образование: гештальт-терапевт, когнитивно-бихевиоральный терапевт, «Символ-Драма», программы по стресс-менеджменту, тайм-менеджменту и психологии кризисных ситуаций.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="teacher-card bg-light rounded-xl overflow-hidden shadow-lg">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-16 h-16 bg-gray-300 rounded-full mr-4 overflow-hidden">
+                                <img src="/img/web_img/aleksandr-shtal.webp" width="150" height="150" alt="Александр Шталь" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold">Александр Шталь</h3>
+                                <p class="text-accent">PhD, Мастер Коуч ICTA</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Сертифицированный Профессиональный Мастер Коуч ICTA, Профессиональный Мастер-Тренер ICTA, Аккредитованный тренер ICU, профессиональный психолог, преподаватель психологии и философии. Получил образование и защитился в Люблянском университете (Словения). Преподает в университетах Москвы и Варшавы.
+                        </p>
+                        <p class="text-gray-600 mb-4">
+                            Образование: доктор теологии (UO), педагог (KUL), психолог. Специализации: трансформационный и экзистенциальный коучинг.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="teacher-card bg-light rounded-xl overflow-hidden shadow-lg">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-16 h-16 bg-gray-300 rounded-full mr-4 overflow-hidden">
+                                <img src="/img/web_img/shmel.webp" width="496" height="572" alt="Шмелев Илья" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold">Шмелев Илья</h3>
+                                <p class="text-accent">Кандидат психологических наук</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Certified Professional Master Trainer ICU. Certified Professional Master and Trainer of Coaching and Executive Coach (опыт работы с 2009 г). Certified Business Trainer международного класса (опыт тренерской работы с 2004 года). Провел более 1000 тренингов и семинаров в странах СНГ и ЕС.
+                        </p>
+                        <p class="text-gray-600 mb-4">
+                            Старший преподаватель департамента психологии НИУ ВШЭ и МФТИ. Профессиональный психолог-консультант. Проводит индивидуальный и командный коучинг для руководителей крупных международных компаний. Включен в Международную энциклопедию «WHO IS WHO». Ведущий блока «командный коучинг».
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="teacher-card bg-light rounded-xl overflow-hidden shadow-lg">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-16 h-16 bg-gray-300 rounded-full mr-4 overflow-hidden">
+                                <img src="https://i.imgur.com/d77OVFz.jpeg" width="327" height="416" alt="Елена Хованская" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold">Елена Хованская</h3>
+                                <p class="text-accent">Мастер Коуч ICU</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Сертифицированный ICU Professional Master Coach, тренер ICU. Оказывала услуги коучинга спортсменам олимпийской сборной. Использует коучинг в процессе подготовки спортсменов-футболистов и других видов спорта. Координатор программ центров Коучинга ICU.
+                        </p>
+                        <p class="text-gray-600 mb-4">
+                            Образование: высшее, факультет психологии. Повышение квалификации: Институт Консультирования и Системных Решений на базе Высшей школы психологии. Специалист в области стратегического планирования, управления человеческими ресурсами, системного подхода в консультировании.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+   <!-- Pricing -->
+
+<!-- Переработанный раздел отзывов: видео 2× на мобилках, 4× на десктопе -->
+<section class="py-16 bg-white">
+  <div class="container mx-auto px-4 max-w-6xl">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-6 text-dark">
+      Отзывы студентов и выпускников
+    </h2>
+    <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+      Узнайте, что говорят наши студенты и выпускники о программе подготовки профессиональных коучей
+    </p>
+
+    <!-- Видео отзывы -->
+    <h3 id="video-reviews" class="text-xl font-semibold mb-4 text-primary">Видео отзывы</h3>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
+      <!-- Карточка видео -->
+      <div class="testimonial-card bg-light p-4 rounded-xl shadow-md">
+        <div class="relative pb-[56.25%] overflow-hidden rounded-lg">
+          <button type="button" class="icu-video-preview" data-video-id="BGKFLuzWKxU" data-video-title="Отзыв Натальи Королевой" aria-label="Воспроизвести видео: Отзыв Натальи Королевой"><img src="https://i.ytimg.com/vi/BGKFLuzWKxU/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="icu-video-play" aria-hidden="true"><i class="fas fa-play"></i></span><span class="icu-video-label" aria-hidden="true">Смотреть видео</span></button>
+        </div>
+        <h4 class="font-semibold mt-3">Наталья Королева</h4>
+        <p class="text-sm text-gray-600">Выпускница программы</p>
+      </div>
+
+      <div class="testimonial-card bg-light p-4 rounded-xl shadow-md">
+        <div class="relative pb-[56.25%] overflow-hidden rounded-lg">
+          <button type="button" class="icu-video-preview" data-video-id="wQPNXiy0yGM" data-video-title="Отзыв Татьяны" aria-label="Воспроизвести видео: Отзыв Татьяны"><img src="https://i.ytimg.com/vi/wQPNXiy0yGM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="icu-video-play" aria-hidden="true"><i class="fas fa-play"></i></span><span class="icu-video-label" aria-hidden="true">Смотреть видео</span></button>
+        </div>
+        <h4 class="font-semibold mt-3">Татьяна Иванова</h4>
+        <p class="text-sm text-gray-600">Студентка программы</p>
+      </div>
+
+      <div class="testimonial-card bg-light p-4 rounded-xl shadow-md">
+        <div class="relative pb-[56.25%] overflow-hidden rounded-lg">
+          <button type="button" class="icu-video-preview" data-video-id="5LjhfAlgD2I" data-video-title="Отзыв Андрея Зубенко" aria-label="Воспроизвести видео: Отзыв Андрея Зубенко"><img src="https://i.ytimg.com/vi/5LjhfAlgD2I/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="icu-video-play" aria-hidden="true"><i class="fas fa-play"></i></span><span class="icu-video-label" aria-hidden="true">Смотреть видео</span></button>
+        </div>
+        <h4 class="font-semibold mt-3">Андрей Зубенко</h4>
+        <p class="text-sm text-gray-600">Кандидат экономических наук</p>
+      </div>
+
+      <div class="testimonial-card bg-light p-4 rounded-xl shadow-md">
+        <div class="relative pb-[56.25%] overflow-hidden rounded-lg">
+          <button type="button" class="icu-video-preview" data-video-id="YVBYDoPOnBs" data-video-title="Отзыв Зарины Коневой" aria-label="Воспроизвести видео: Отзыв Зарины Коневой"><img src="https://i.ytimg.com/vi/YVBYDoPOnBs/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="icu-video-play" aria-hidden="true"><i class="fas fa-play"></i></span><span class="icu-video-label" aria-hidden="true">Смотреть видео</span></button>
+        </div>
+        <h4 class="font-semibold mt-3">Зарина Конева</h4>
+        <p class="text-sm text-gray-600">Выпускница программы</p>
+      </div>
+    </div>
+    <!-- A separate locally hosted documentary review archive, distinct from student testimonials. -->
+    <div class="max-w-4xl mx-auto p-6 md:p-8 rounded-2xl bg-gradient-to-br from-blue-50 to-indigo-50 border border-blue-100 shadow-sm text-center">
+      <p class="text-sm font-bold uppercase tracking-wider text-blue-700 mb-2"><i class="fas fa-file-alt mr-2" aria-hidden="true"></i>Документальный архив ICU</p>
+      <h3 class="text-xl md:text-2xl font-extrabold text-gray-800 mb-3">25 отзывов организаций, рецензий и публикаций</h3>
+      <p class="text-gray-600 mb-5 max-w-2xl mx-auto">Посмотрите оригинальные сканы отзывов компаний, университетских рецензий и публикаций о работе ICU. Все 25 документов сохранены непосредственно на нашем сайте.</p>
+      <a href="/otziw.html" class="inline-flex items-center justify-center gap-2 bg-primary hover:bg-blue-800 text-white font-bold px-6 py-3 rounded-full transition duration-300 shadow-sm">
+        Открыть архив из 25 материалов
+        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+      <p class="text-gray-500 text-sm mt-4">Видеоотзывы участников обучения доступны выше.</p>
+    </div>
+  </div>
+</section>
+
+
+ <!-- FAQ Section with Accordion -->
+        <section id="faq" class="py-20 bg-light">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Часто задаваемые вопросы</h2>
+                <div class="max-w-3xl mx-auto space-y-4">
+                    <!-- FAQ Item 1 -->
+                    <div class="faq-item bg-white rounded-xl shadow-md overflow-hidden">
+                        <h3 class="text-lg font-semibold"><button type="button" class="accordion-btn w-full flex justify-between items-center p-6 text-left focus:outline-none" aria-expanded="false" aria-controls="faq-answer-1">
+                            <span>Какой документ я получу после обучения?</span>
+                            <i class="fas fa-chevron-down transition-transform duration-300" aria-hidden="true"></i>
+                        </button></h3>
+                        <div id="faq-answer-1" class="accordion-content px-6" aria-hidden="true" inert>
+                            <div class="pb-6 text-gray-600">
+                                <p>При выполнении требований программы, практики и супервизии можно получить следующие документы:</p>
+                                <ul class="list-disc pl-5 mt-2 space-y-1">
+                                    <li>Международный сертификат "Professional Coach ICU" на английском языке</li>
+                                    <li>Диплом о профессиональной переподготовке возможен при выполнении дополнительных условий. Их уточняет координатор.</li>
+                                    <li>Кредиты TESU для выпускников 2026–2027 годов не гарантированы: требуется индивидуальное рассмотрение университетом</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- FAQ Item 2 -->
+                    <div class="faq-item bg-white rounded-xl shadow-md overflow-hidden">
+                        <h3 class="text-lg font-semibold"><button type="button" class="accordion-btn w-full flex justify-between items-center p-6 text-left focus:outline-none" aria-expanded="false" aria-controls="faq-answer-2">
+                            <span>Какие требования для поступления на курс?</span>
+                            <i class="fas fa-chevron-down transition-transform duration-300" aria-hidden="true"></i>
+                        </button></h3>
+                        <div id="faq-answer-2" class="accordion-content px-6" aria-hidden="true" inert>
+                            <div class="pb-6 text-gray-600">
+                                <p>Основные требования для зачисления на программу:</p>
+                                <ul class="list-disc pl-5 mt-2 space-y-1">
+                                    <li>Готовность к интенсивному обучению и практике</li>
+                                    <li>Собеседование с куратором программы</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item bg-white rounded-xl shadow-md overflow-hidden">
+                        <h3 class="text-lg font-semibold"><button type="button" class="accordion-btn w-full flex justify-between items-center p-6 text-left" aria-expanded="false" aria-controls="faq-answer-3">
+                            <span>Где и на каком языке проходят занятия?</span>
+                            <i class="fas fa-chevron-down transition-transform duration-300" aria-hidden="true"></i>
+                        </button></h3>
+                        <div id="faq-answer-3" class="accordion-content px-6" aria-hidden="true" inert>
+                            <p class="pb-6 text-gray-600">Coach Union организует обучение из Риги. Все восемь модулей проходят онлайн в Zoom на русском языке. Занятия обычно по выходным. Первый учебный день — 6 марта 2027 года. <a class="cu-inline-link" href="/raspisanie.html">Открыть расписание</a>.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item bg-white rounded-xl shadow-md overflow-hidden">
+                        <h3 class="text-lg font-semibold"><button type="button" class="accordion-btn w-full flex justify-between items-center p-6 text-left" aria-expanded="false" aria-controls="faq-answer-4">
+                            <span>Сколько стоит обучение и как его оплатить?</span>
+                            <i class="fas fa-chevron-down transition-transform duration-300" aria-hidden="true"></i>
+                        </button></h3>
+                        <div id="faq-answer-4" class="accordion-content px-6" aria-hidden="true" inert>
+                            <p class="pb-6 text-gray-600">Можно оплачивать каждый модуль отдельно по 180 €. Полная стоимость восьми модулей — 1 440 €. При полной предоплате скидка 15%, итоговая стоимость — 1 224 €. <a class="cu-inline-link" href="#consultation">Порядок оплаты можно обсудить с координатором</a>.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item bg-white rounded-xl shadow-md overflow-hidden">
+                        <h3 class="text-lg font-semibold"><button type="button" class="accordion-btn w-full flex justify-between items-center p-6 text-left" aria-expanded="false" aria-controls="faq-answer-5">
+                            <span>Что входит в практику и как устроены супервизии?</span>
+                            <i class="fas fa-chevron-down transition-transform duration-300" aria-hidden="true"></i>
+                        </button></h3>
+                        <div id="faq-answer-5" class="accordion-content px-6" aria-hidden="true" inert>
+                            <p class="pb-6 text-gray-600">Между модулями предусмотрено 60 часов практики в группах, по 20 часов в ролях клиента, коуча и супервизора. Дополнительно программа предусматривает 10 командных сессий в роли коуча, 4 часа личного коучинга и посещение 4 супервизий с разбором практики.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item bg-white rounded-xl shadow-md overflow-hidden">
+                        <h3 class="text-lg font-semibold"><button type="button" class="accordion-btn w-full flex justify-between items-center p-6 text-left" aria-expanded="false" aria-controls="faq-answer-6">
+                            <span>Что происходит после заполнения формы?</span>
+                            <i class="fas fa-chevron-down transition-transform duration-300" aria-hidden="true"></i>
+                        </button></h3>
+                        <div id="faq-answer-6" class="accordion-content px-6" aria-hidden="true" inert>
+                            <p class="pb-6 text-gray-600">В WhatsApp откроется черновик. Проверьте его и нажмите «Отправить». Координатор ответит на вопросы о занятиях, документах и оплате. Можно сразу <a class="cu-inline-link" href="#consultation">открыть WhatsApp из раздела записи</a>.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- Certificates with Lightbox -->
+
 <section id="coach-competencies" class="py-16 bg-gradient-to-b from-gray-50 to-gray-100">
     <div class="container mx-auto px-4 max-w-6xl">
-        <div class="text-center mb-16">
+        <div class="text-center mb-8">
             <h2 class="text-3xl md:text-4xl font-extrabold text-gray-800 mb-4">
                 Ключевые компетенции профессионального коуча
             </h2>
@@ -965,8 +1422,9 @@
             </p>
         </div>
 
-        <!-- Основные компетенции -->
-        <div class="mb-20">
+        <div class="cu-competency-groups">
+          <details class="cu-competency-group"><summary class="cu-competency-summary"><span><strong>11 основных компетенций</strong><small>Этика, контакт, вопросы, слушание, цели и управление прогрессом.</small></span><span class="cu-competency-action"><span class="cu-show-label">Раскрыть</span><span class="cu-hide-label">Свернуть</span><i class="fas fa-chevron-down" aria-hidden="true"></i></span></summary><div class="cu-competency-body">        <!-- Основные компетенции -->
+        <div class="cu-competency-inner">
             <h3 class="text-2xl font-bold text-gray-800 mb-8 text-center">
                 Основные компетенции 
             </h3>
@@ -1321,8 +1779,9 @@
             </div>
         </div>
 
-<!-- Дополнительные компетенции -->
-        <div class="mt-16">
+</div></details>
+          <details class="cu-competency-group"><summary class="cu-competency-summary"><span><strong>5 дополнительных компетенций ICU</strong><small>Осознанность, развитие, системное и визионерское мышление, культурная компетентность.</small></span><span class="cu-competency-action"><span class="cu-show-label">Раскрыть</span><span class="cu-hide-label">Свернуть</span><i class="fas fa-chevron-down" aria-hidden="true"></i></span></summary><div class="cu-competency-body"><!-- Дополнительные компетенции -->
+        <div class="cu-competency-inner">
             <h3 class="text-2xl font-bold text-gray-800 mb-8 text-center">
                 Дополнительные компетенции ICU
             </h3>
@@ -1404,482 +1863,11 @@
                 </div>
             </div>
         </div>
+</div></details>
+        </div>
     </div>
 </section>
 
-
-<!-- Optimized Learning Process Section -->
-<section id="learning" class="py-12 sm:py-16 bg-light">
-  <div class="container mx-auto px-4">
-    <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-8 sm:mb-12">
-      Как проходит обучение
-    </h2>
-
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-      <!-- Теоретические и практические занятия -->
-      <div class="bg-white p-6 sm:p-8 rounded-xl shadow-md text-center">
-        <div class="w-12 h-12 sm:w-14 sm:h-14 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
-          <i class="fas fa-video text-white text-xl sm:text-2xl"></i>
-        </div>
-        <h3 class="text-lg sm:text-xl font-semibold mb-2">
-          Теоретические и практические занятия
-        </h3>
-        <p class="text-gray-600 text-sm sm:text-base">
-          Занятия проходят онлайн в Zoom на русском языке, преимущественно по субботам и воскресеньям. Первый учебный день — 6 марта 2027 года. <a class="cu-inline-link" href="/raspisanie.html">Смотрите расписание модулей</a>.
-        </p>
-      </div>
-
-      <!-- Межмодульная практика -->
-      <div class="bg-white p-6 sm:p-8 rounded-xl shadow-md text-center">
-        <div class="w-12 h-12 sm:w-14 sm:h-14 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
-          <i class="fas fa-users text-white text-xl sm:text-2xl"></i>
-        </div>
-        <h3 class="text-lg sm:text-xl font-semibold mb-2">
-          Межмодульная практика
-        </h3>
-        <p class="text-gray-600 text-sm sm:text-base">
-          Студенты проводят сессии в тройках и мини‑группах для закрепления навыков.
-        </p>
-      </div>
-
-      <!-- Групповые супервизии -->
-      <div class="bg-white p-6 sm:p-8 rounded-xl shadow-md text-center">
-        <div class="w-12 h-12 sm:w-14 sm:h-14 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
-          <i class="fas fa-chalkboard-teacher text-white text-xl sm:text-2xl"></i>
-        </div>
-        <h3 class="text-lg sm:text-xl font-semibold mb-2">
-          Групповые супервизии
-        </h3>
-        <p class="text-gray-600 text-sm sm:text-base">
-          Практика коуч‑сессий под руководством супервизора ICU.
-        </p>
-      </div>
-
-      <!-- Сдача экзамена -->
-      <div class="bg-white p-6 sm:p-8 rounded-xl shadow-md text-center">
-        <div class="w-12 h-12 sm:w-14 sm:h-14 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
-          <i class="fas fa-file-alt text-white text-xl sm:text-2xl"></i>
-        </div>
-        <h3 class="text-lg sm:text-xl font-semibold mb-2">
-          Сдача экзамена
-        </h3>
-        <p class="text-gray-600 text-sm sm:text-base">
-          Тесты и поведенческая сертификация для закрепления материала.
-        </p>
-      </div>
-
-      <!-- Получение документов -->
-      <div class="bg-white p-6 sm:p-8 rounded-xl shadow-md text-center">
-        <div class="w-12 h-12 sm:w-14 sm:h-14 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
-          <i class="fas fa-certificate text-white text-xl sm:text-2xl"></i>
-        </div>
-        <h3 class="text-lg sm:text-xl font-semibold mb-2">
-          Получение документов
-        </h3>
-        <p class="text-gray-600 text-sm sm:text-base">
-          Сертификат Professional Coach ICU выдаётся при выполнении сертификационных требований.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-    <!-- Teachers -->
-    <section id="teachers" class="py-20 bg-white">
-        <div class="container mx-auto px-4">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">
-                Ведущие преподаватели
-            </h2>
-            
-            <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
-                <div class="teacher-card bg-light rounded-xl overflow-hidden shadow-lg">
-                    <div class="p-6">
-                        <div class="flex items-center mb-4">
-                            <div class="w-16 h-16 bg-gray-300 rounded-full mr-4 overflow-hidden">
-                                <img src="/img/web_img/742-mixail.webp" width="395" height="400" alt="Дернаковский Михаил" class="w-full h-full object-cover" loading="lazy" decoding="async">
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-bold">Дернаковский Михаил Викторович</h3>
-                                <p class="text-accent">Мастер Тренер ICU</p>
-                            </div>
-                        </div>
-                        <p class="text-gray-600 mb-4">
-                            Бизнес-тренер, аккредитованный Мастер Тренер ICU. Член консультативного Совета в сфере HR-менеджмента Университета Франклина (США). Преподаватель программы МВА. Учредитель группы компаний «Коучинг Центр ICU» и 5 юридических лиц. Реализовал более тысячи тренинговых и коучинговых проектов в Литве, Латвии, Эстонии, Польше, Грузии, Беларуси, Украине, России.
-                        </p>
-                        <p class="text-gray-600 mb-4">
-                            Образование: врач психиатр, психотерапевт; психолог со специализацией предпринимательская деятельность и менеджмент. Дополнительное образование: гештальт-терапевт, когнитивно-бихевиоральный терапевт, «Символ-Драма», программы по стресс-менеджменту, тайм-менеджменту и психологии кризисных ситуаций.
-                        </p>
-                    </div>
-                </div>
-                
-                <div class="teacher-card bg-light rounded-xl overflow-hidden shadow-lg">
-                    <div class="p-6">
-                        <div class="flex items-center mb-4">
-                            <div class="w-16 h-16 bg-gray-300 rounded-full mr-4 overflow-hidden">
-                                <img src="/img/web_img/aleksandr-shtal.webp" width="150" height="150" alt="Александр Шталь" class="w-full h-full object-cover" loading="lazy" decoding="async">
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-bold">Александр Шталь</h3>
-                                <p class="text-accent">PhD, Мастер Коуч ICTA</p>
-                            </div>
-                        </div>
-                        <p class="text-gray-600 mb-4">
-                            Сертифицированный Профессиональный Мастер Коуч ICTA, Профессиональный Мастер-Тренер ICTA, Аккредитованный тренер ICU, профессиональный психолог, преподаватель психологии и философии. Получил образование и защитился в Люблянском университете (Словения). Преподает в университетах Москвы и Варшавы.
-                        </p>
-                        <p class="text-gray-600 mb-4">
-                            Образование: доктор теологии (UO), педагог (KUL), психолог. Специализации: трансформационный и экзистенциальный коучинг.
-                        </p>
-                    </div>
-                </div>
-                
-                <div class="teacher-card bg-light rounded-xl overflow-hidden shadow-lg">
-                    <div class="p-6">
-                        <div class="flex items-center mb-4">
-                            <div class="w-16 h-16 bg-gray-300 rounded-full mr-4 overflow-hidden">
-                                <img src="/img/web_img/shmel.webp" width="496" height="572" alt="Шмелев Илья" class="w-full h-full object-cover" loading="lazy" decoding="async">
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-bold">Шмелев Илья</h3>
-                                <p class="text-accent">Кандидат психологических наук</p>
-                            </div>
-                        </div>
-                        <p class="text-gray-600 mb-4">
-                            Certified Professional Master Trainer ICU. Certified Professional Master and Trainer of Coaching and Executive Coach (опыт работы с 2009 г). Certified Business Trainer международного класса (опыт тренерской работы с 2004 года). Провел более 1000 тренингов и семинаров в странах СНГ и ЕС.
-                        </p>
-                        <p class="text-gray-600 mb-4">
-                            Старший преподаватель департамента психологии НИУ ВШЭ и МФТИ. Профессиональный психолог-консультант. Проводит индивидуальный и командный коучинг для руководителей крупных международных компаний. Включен в Международную энциклопедию «WHO IS WHO». Ведущий блока «командный коучинг».
-                        </p>
-                    </div>
-                </div>
-                
-                <div class="teacher-card bg-light rounded-xl overflow-hidden shadow-lg">
-                    <div class="p-6">
-                        <div class="flex items-center mb-4">
-                            <div class="w-16 h-16 bg-gray-300 rounded-full mr-4 overflow-hidden">
-                                <img src="https://i.imgur.com/d77OVFz.jpeg" width="327" height="416" alt="Елена Хованская" class="w-full h-full object-cover" loading="lazy" decoding="async">
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-bold">Елена Хованская</h3>
-                                <p class="text-accent">Мастер Коуч ICU</p>
-                            </div>
-                        </div>
-                        <p class="text-gray-600 mb-4">
-                            Сертифицированный ICU Professional Master Coach, тренер ICU. Оказывала услуги коучинга спортсменам олимпийской сборной. Использует коучинг в процессе подготовки спортсменов-футболистов и других видов спорта. Координатор программ центров Коучинга ICU.
-                        </p>
-                        <p class="text-gray-600 mb-4">
-                            Образование: высшее, факультет психологии. Повышение квалификации: Институт Консультирования и Системных Решений на базе Высшей школы психологии. Специалист в области стратегического планирования, управления человеческими ресурсами, системного подхода в консультировании.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-
-
-
-   <!-- Pricing -->
-<section id="pricing" class="py-20 bg-gray-50">
-  <div class="container mx-auto px-4">
-    <h2 class="text-3xl md:text-4xl font-bold text-center mb-6">
-      Стоимость обучения
-    </h2>
-    <div class="icu-total-price" aria-label="Стоимость всей программы">
-      <div><span class="icu-price-label">Оплата по модулям</span><strong>180 € за модуль</strong><small>Можно платить за каждый модуль отдельно. Всего 1 440 € за 8 модулей.</small></div>
-      <div><span class="icu-price-label">При полной предоплате со скидкой 15%</span><strong>1 224 €</strong><small>Экономия 216 €</small></div>
-      <p class="icu-price-legal">Расчёт на основе опубликованных условий. Состав стоимости, порядок оплаты и условия выдачи документов уточняйте у координатора перед оформлением.</p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
-      
-      <article class="cu-price-card">
-        <h3>Как записаться на курс</h3>
-        <ol>
-          <li>Напишите координатору в WhatsApp напрямую или через форму.</li>
-          <li>Обсудите программу, расписание и условия сертификации на бесплатной консультации.</li>
-          <li>Согласуйте участие и удобный способ оплаты.</li>
-        </ol>
-        <a class="cu-button cu-button-primary" href="#consultation">Связаться с координатором</a>
-      </article>
-
-      <!-- Accreditation -->
-      <div class="relative bg-white rounded-xl shadow-lg border border-gray-200 overflow-hidden group">
-        <div class="bg-secondary text-white p-6">
-          <h3 class="text-2xl font-bold mb-2">Сертификация и документы</h3>
-          <p class="text-lg">Professional Coach ICU</p>
-        </div>
-        <div class="p-6 space-y-6">
-          <!-- Logo + Info -->
-          <div class="flex items-center space-x-4">
-            <div class="relative">
-              <img
-                src="https://i.imgur.com/BZ0tEg8.jpeg" width="320" height="220"
-                alt="Professional Coach ICU"
-                class="w-16 h-16 rounded-lg shadow"
-               loading="lazy" decoding="async">
-              <!-- Лупа -->
-              <button type="button"
-                class="absolute inset-0 flex items-center justify-center bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity"
-                data-full="https://i.imgur.com/BZ0tEg8.jpeg"
-                aria-label="Просмотреть сертификат"
-              >
-                <svg xmlns="http://www.w3.org/2000/svg"
-                     class="w-8 h-8 text-white"
-                     fill="none" viewBox="0 0 24 24"
-                     stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                        d="M21 21l-4.35-4.35M9.5 17a7.5 7.5 0 100-15 7.5 7.5 0 000 15z" />
-                </svg>
-              </button>
-            </div>
-            <div>
-              <h4 class="font-bold">Professional Coach ICU</h4>
-              <p class="text-sm text-gray-600">Международный сертификат</p>
-            </div>
-          </div>
-
-          <ul class="space-y-4">
-            <li class="flex items-start">
-              <i class="fas fa-university text-primary mt-1 mr-2"></i>
-              <span>Историческая оценка обучения ICU университетом Thomas Edison State University (2015–2025)</span>
-            </li>
-            <li class="flex items-start">
-              <i class="fas fa-graduation-cap text-primary mt-1 mr-2"></i>
-              <span>До 6 кредитов TESU — только после индивидуального рассмотрения заявки, без гарантии</span>
-            </li>
-            <li class="flex items-start">
-              <i class="fas fa-handshake text-primary mt-1 mr-2"></i>
-              <span><a class="cu-inline-link" href="#course-credentials">Образцы документов и условия получения</a></span>
-            </li>
-          <li class="flex items-start"><i class="fas fa-info-circle text-primary mt-1 mr-2" aria-hidden="true"></i><span>Период оценки TESU закончился 30 июня 2025 года. <a href="https://www2.tesu.edu/oplr/client.php?client=ICU" target="_blank" rel="noopener noreferrer" class="text-primary underline">Проверить актуальные условия в реестре университета</a>.</span></li>
-          </ul>
-
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-</section>
-<!-- Переработанный раздел отзывов: видео 2× на мобилках, 4× на десктопе -->
-<section class="py-16 bg-white">
-  <div class="container mx-auto px-4 max-w-6xl">
-    <h2 class="text-3xl md:text-4xl font-bold text-center mb-6 text-dark">
-      Отзывы студентов и выпускников
-    </h2>
-    <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
-      Узнайте, что говорят наши студенты и выпускники о программе подготовки профессиональных коучей
-    </p>
-
-    <!-- Видео отзывы -->
-    <h3 id="video-reviews" class="text-xl font-semibold mb-4 text-primary">Видео отзывы</h3>
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
-      <!-- Карточка видео -->
-      <div class="testimonial-card bg-light p-4 rounded-xl shadow-md">
-        <div class="relative pb-[56.25%] overflow-hidden rounded-lg">
-          <button type="button" class="icu-video-preview" data-video-id="BGKFLuzWKxU" data-video-title="Отзыв Натальи Королевой" aria-label="Воспроизвести видео: Отзыв Натальи Королевой"><img src="https://i.ytimg.com/vi/BGKFLuzWKxU/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="icu-video-play" aria-hidden="true"><i class="fas fa-play"></i></span><span class="icu-video-label" aria-hidden="true">Смотреть видео</span></button>
-        </div>
-        <h4 class="font-semibold mt-3">Наталья Королева</h4>
-        <p class="text-sm text-gray-600">Выпускница программы</p>
-      </div>
-
-      <div class="testimonial-card bg-light p-4 rounded-xl shadow-md">
-        <div class="relative pb-[56.25%] overflow-hidden rounded-lg">
-          <button type="button" class="icu-video-preview" data-video-id="wQPNXiy0yGM" data-video-title="Отзыв Татьяны" aria-label="Воспроизвести видео: Отзыв Татьяны"><img src="https://i.ytimg.com/vi/wQPNXiy0yGM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="icu-video-play" aria-hidden="true"><i class="fas fa-play"></i></span><span class="icu-video-label" aria-hidden="true">Смотреть видео</span></button>
-        </div>
-        <h4 class="font-semibold mt-3">Татьяна Иванова</h4>
-        <p class="text-sm text-gray-600">Студентка программы</p>
-      </div>
-
-      <div class="testimonial-card bg-light p-4 rounded-xl shadow-md">
-        <div class="relative pb-[56.25%] overflow-hidden rounded-lg">
-          <button type="button" class="icu-video-preview" data-video-id="5LjhfAlgD2I" data-video-title="Отзыв Андрея Зубенко" aria-label="Воспроизвести видео: Отзыв Андрея Зубенко"><img src="https://i.ytimg.com/vi/5LjhfAlgD2I/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="icu-video-play" aria-hidden="true"><i class="fas fa-play"></i></span><span class="icu-video-label" aria-hidden="true">Смотреть видео</span></button>
-        </div>
-        <h4 class="font-semibold mt-3">Андрей Зубенко</h4>
-        <p class="text-sm text-gray-600">Кандидат экономических наук</p>
-      </div>
-
-      <div class="testimonial-card bg-light p-4 rounded-xl shadow-md">
-        <div class="relative pb-[56.25%] overflow-hidden rounded-lg">
-          <button type="button" class="icu-video-preview" data-video-id="YVBYDoPOnBs" data-video-title="Отзыв Зарины Коневой" aria-label="Воспроизвести видео: Отзыв Зарины Коневой"><img src="https://i.ytimg.com/vi/YVBYDoPOnBs/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="icu-video-play" aria-hidden="true"><i class="fas fa-play"></i></span><span class="icu-video-label" aria-hidden="true">Смотреть видео</span></button>
-        </div>
-        <h4 class="font-semibold mt-3">Зарина Конева</h4>
-        <p class="text-sm text-gray-600">Выпускница программы</p>
-      </div>
-    </div>
-    <!-- A separate locally hosted documentary review archive, distinct from student testimonials. -->
-    <div class="max-w-4xl mx-auto p-6 md:p-8 rounded-2xl bg-gradient-to-br from-blue-50 to-indigo-50 border border-blue-100 shadow-sm text-center">
-      <p class="text-sm font-bold uppercase tracking-wider text-blue-700 mb-2"><i class="fas fa-file-alt mr-2" aria-hidden="true"></i>Документальный архив ICU</p>
-      <h3 class="text-xl md:text-2xl font-extrabold text-gray-800 mb-3">25 отзывов организаций, рецензий и публикаций</h3>
-      <p class="text-gray-600 mb-5 max-w-2xl mx-auto">Посмотрите оригинальные сканы отзывов компаний, университетских рецензий и публикаций о работе ICU. Все 25 документов сохранены непосредственно на нашем сайте.</p>
-      <a href="/otziw.html" class="inline-flex items-center justify-center gap-2 bg-primary hover:bg-blue-800 text-white font-bold px-6 py-3 rounded-full transition duration-300 shadow-sm">
-        Открыть архив из 25 материалов
-        <i class="fas fa-arrow-right" aria-hidden="true"></i>
-      </a>
-      <p class="text-gray-500 text-sm mt-4">Видеоотзывы участников обучения доступны выше.</p>
-    </div>
-  </div>
-</section>
-
-
- <!-- FAQ Section with Accordion -->
-        <section id="faq" class="py-20 bg-light">
-            <div class="container mx-auto px-4">
-                <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Часто задаваемые вопросы</h2>
-                <div class="max-w-3xl mx-auto space-y-4">
-                    <!-- FAQ Item 1 -->
-                    <div class="faq-item bg-white rounded-xl shadow-md overflow-hidden">
-                        <h3 class="text-lg font-semibold"><button type="button" class="accordion-btn w-full flex justify-between items-center p-6 text-left focus:outline-none" aria-expanded="false" aria-controls="faq-answer-1">
-                            <span>Какой документ я получу после обучения?</span>
-                            <i class="fas fa-chevron-down transition-transform duration-300" aria-hidden="true"></i>
-                        </button></h3>
-                        <div id="faq-answer-1" class="accordion-content px-6" aria-hidden="true" inert>
-                            <div class="pb-6 text-gray-600">
-                                <p>При выполнении требований программы, практики и супервизии можно получить следующие документы:</p>
-                                <ul class="list-disc pl-5 mt-2 space-y-1">
-                                    <li>Международный сертификат "Professional Coach ICU" на английском языке</li>
-                                    <li>Диплом о профессиональной переподготовке возможен при выполнении дополнительных условий. Их уточняет координатор.</li>
-                                    <li>Кредиты TESU для выпускников 2026–2027 годов не гарантированы: требуется индивидуальное рассмотрение университетом</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- FAQ Item 2 -->
-                    <div class="faq-item bg-white rounded-xl shadow-md overflow-hidden">
-                        <h3 class="text-lg font-semibold"><button type="button" class="accordion-btn w-full flex justify-between items-center p-6 text-left focus:outline-none" aria-expanded="false" aria-controls="faq-answer-2">
-                            <span>Какие требования для поступления на курс?</span>
-                            <i class="fas fa-chevron-down transition-transform duration-300" aria-hidden="true"></i>
-                        </button></h3>
-                        <div id="faq-answer-2" class="accordion-content px-6" aria-hidden="true" inert>
-                            <div class="pb-6 text-gray-600">
-                                <p>Основные требования для зачисления на программу:</p>
-                                <ul class="list-disc pl-5 mt-2 space-y-1">
-                                    <li>Готовность к интенсивному обучению и практике</li>
-                                    <li>Собеседование с куратором программы</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="faq-item bg-white rounded-xl shadow-md overflow-hidden">
-                        <h3 class="text-lg font-semibold"><button type="button" class="accordion-btn w-full flex justify-between items-center p-6 text-left" aria-expanded="false" aria-controls="faq-answer-3">
-                            <span>Где и на каком языке проходят занятия?</span>
-                            <i class="fas fa-chevron-down transition-transform duration-300" aria-hidden="true"></i>
-                        </button></h3>
-                        <div id="faq-answer-3" class="accordion-content px-6" aria-hidden="true" inert>
-                            <p class="pb-6 text-gray-600">Coach Union организует обучение из Риги. Все восемь модулей проходят онлайн в Zoom на русском языке. Занятия обычно по выходным. Первый учебный день — 6 марта 2027 года. <a class="cu-inline-link" href="/raspisanie.html">Открыть расписание</a>.</p>
-                        </div>
-                    </div>
-                    <div class="faq-item bg-white rounded-xl shadow-md overflow-hidden">
-                        <h3 class="text-lg font-semibold"><button type="button" class="accordion-btn w-full flex justify-between items-center p-6 text-left" aria-expanded="false" aria-controls="faq-answer-4">
-                            <span>Сколько стоит обучение и как его оплатить?</span>
-                            <i class="fas fa-chevron-down transition-transform duration-300" aria-hidden="true"></i>
-                        </button></h3>
-                        <div id="faq-answer-4" class="accordion-content px-6" aria-hidden="true" inert>
-                            <p class="pb-6 text-gray-600">Можно оплачивать каждый модуль отдельно по 180 €. Полная стоимость восьми модулей — 1 440 €. При полной предоплате скидка 15%, итоговая стоимость — 1 224 €. <a class="cu-inline-link" href="#consultation">Порядок оплаты можно обсудить с координатором</a>.</p>
-                        </div>
-                    </div>
-                    <div class="faq-item bg-white rounded-xl shadow-md overflow-hidden">
-                        <h3 class="text-lg font-semibold"><button type="button" class="accordion-btn w-full flex justify-between items-center p-6 text-left" aria-expanded="false" aria-controls="faq-answer-5">
-                            <span>Что входит в практику и как устроены супервизии?</span>
-                            <i class="fas fa-chevron-down transition-transform duration-300" aria-hidden="true"></i>
-                        </button></h3>
-                        <div id="faq-answer-5" class="accordion-content px-6" aria-hidden="true" inert>
-                            <p class="pb-6 text-gray-600">Между модулями предусмотрено 60 часов практики в группах, по 20 часов в ролях клиента, коуча и супервизора. Дополнительно программа предусматривает 10 командных сессий в роли коуча, 4 часа личного коучинга и посещение 4 супервизий с разбором практики.</p>
-                        </div>
-                    </div>
-                    <div class="faq-item bg-white rounded-xl shadow-md overflow-hidden">
-                        <h3 class="text-lg font-semibold"><button type="button" class="accordion-btn w-full flex justify-between items-center p-6 text-left" aria-expanded="false" aria-controls="faq-answer-6">
-                            <span>Что происходит после заполнения формы?</span>
-                            <i class="fas fa-chevron-down transition-transform duration-300" aria-hidden="true"></i>
-                        </button></h3>
-                        <div id="faq-answer-6" class="accordion-content px-6" aria-hidden="true" inert>
-                            <p class="pb-6 text-gray-600">В WhatsApp откроется черновик. Проверьте его и нажмите «Отправить». Координатор ответит на вопросы о занятиях, документах и оплате. Можно сразу <a class="cu-inline-link" href="#consultation">открыть WhatsApp из раздела записи</a>.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-<!-- Certificates with Lightbox -->
-<section id="course-credentials" class="py-20 bg-white">
-  <div class="container mx-auto px-4">
-    <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">
-      Примеры документов после обучения
-    </h2>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
-      <!-- Сертификат ICU -->
-      <div class="relative text-center group">
-        <h3 class="text-xl font-bold mb-4">Сертификат Professional Coach ICU</h3>
-        <img
-          src="https://i.imgur.com/BZ0tEg8.jpeg" width="320" height="220"
-          alt="Пример сертификата ICU"
-          class="w-full rounded-lg shadow-lg"
-         loading="lazy" decoding="async">
-        <!-- Лупа -->
-        <button type="button"
-          class="absolute inset-0 flex items-center justify-center bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity"
-          data-full="https://i.imgur.com/BZ0tEg8.jpeg"
-         aria-label="Увеличить образец сертификата Professional Coach ICU">
-          <!-- Heroicons magnifier -->
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M21 21l-4.35-4.35M9.5 17a7.5 7.5 0 100-15 7.5 7.5 0 000 15z" />
-          </svg>
-        </button>
-        <p class="text-gray-600 mt-4">
-          Сертификат Professional Coach ICU на английском языке выдаётся после выполнения требований программы, практики и супервизии.
-        </p>
-      </div>
-
-      <!-- Приложение к диплому -->
-      <div class="relative text-center group">
-        <h3 class="text-xl font-bold mb-4">Образец приложения к диплому</h3>
-        <div class="grid grid-cols-2 gap-4 mb-4">
-          <div class="relative group">
-            <img
-              src="https://i.imgur.com/sh8jjn5.jpeg" width="216" height="300"
-              alt="Первая сторона диплома"
-              class="w-full rounded-lg shadow-lg"
-             loading="lazy" decoding="async">
-            <button type="button"
-              class="absolute inset-0 flex items-center justify-center bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity"
-              data-full="https://i.imgur.com/sh8jjn5.jpeg"
-             aria-label="Увеличить первую страницу приложения к диплому">
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                      d="M21 21l-4.35-4.35M9.5 17a7.5 7.5 0 100-15 7.5 7.5 0 000 15z" />
-              </svg>
-            </button>
-          </div>
-          <div class="relative group">
-            <img
-              src="https://i.imgur.com/Hd3pJh2.jpeg" width="216" height="300"
-              alt="Вторая сторона диплома"
-              class="w-full rounded-lg shadow-lg"
-             loading="lazy" decoding="async">
-            <button type="button"
-              class="absolute inset-0 flex items-center justify-center bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity"
-              data-full="https://i.imgur.com/Hd3pJh2.jpeg"
-             aria-label="Увеличить вторую страницу приложения к диплому">
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                      d="M21 21l-4.35-4.35M9.5 17a7.5 7.5 0 100-15 7.5 7.5 0 000 15z" />
-              </svg>
-            </button>
-          </div>
-        </div>
-        <p class="text-gray-600">
-          Образец приложения к диплому. Условия получения дополнительного документа о переподготовке уточняйте у координатора.
-        </p>
-      </div>
-    </div>
-  </div>
-
-</section>
 <!-- Contact Form Section -->
         <section id="consultation" class="py-16 bg-gradient-to-br from-primary to-secondary">
           <div class="container mx-auto px-4">
