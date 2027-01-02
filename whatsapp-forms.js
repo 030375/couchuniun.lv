@@ -4,7 +4,7 @@
   var WHATSAPP_NUMBER='37126037277';
   var courses={
     professional:'Professional Coach ICU — программа из 8 модулей в Риге',
-    neuro:'Нейрокоучинг ICU — 12–13 декабря 2026 года, онлайн',
+    neuro:'Нейрокоучинг ICU — вопрос о следующем потоке',
     business:'Бизнес-тренинги с коучинговой методологией ICU'
   };
 
